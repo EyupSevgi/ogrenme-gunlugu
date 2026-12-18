@@ -6,3 +6,4 @@ Bu depoda yeni öğrendiğim konuları kısa notlar halinde derliyorum. Her nott
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 18.12.2026 | C++ Döngüler | [donguler/dongu.md](donguler/dongu.md) |
