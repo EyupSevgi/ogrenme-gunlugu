@@ -1,4 +1,4 @@
-# C++ Döngüler (for ve while döngüleri)
+# C++ Döngüler (for ve while döngüleri) 
 
 ## Nerede karşılaştım?
 Programlamaya giriş dersinde bir işlemi birden fazla kez tekrarlamak gerektiğinde karşılaştım.
